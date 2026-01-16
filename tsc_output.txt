@@ -1,0 +1,94 @@
+﻿.next/types/validator.ts(71,39): error TS2306: File 'C:/Users/carlo/.gemini/antigravity/scratch/modmindcraftweb-master/app/buy/[id]/page.tsx' is not a module.
+.next/types/validator.ts(148,31): error TS2344: Type 'typeof import("C:/Users/carlo/.gemini/antigravity/scratch/modmindcraftweb-master/app/layout")' does not satisfy the constraint 'LayoutConfig<"/">'.
+  Types of property 'default' are incompatible.
+    Type '({ children, searchParams, params }: Readonly<{ children: ReactNode; searchParams: URLSearchParams | { [key: string]: string | string[] | undefined; }; params?: { [key: string]: string | string[]; } | undefined; }>) => Promise<...>' is not assignable to type 'ComponentType<LayoutProps<"/">> | ((props: LayoutProps<"/">) => void | Promise<void> | ReactNode | Promise<ReactNode>)'.
+      Type '({ children, searchParams, params }: Readonly<{ children: ReactNode; searchParams: URLSearchParams | { [key: string]: string | string[] | undefined; }; params?: { [key: string]: string | string[]; } | undefined; }>) => Promise<...>' is not assignable to type 'FunctionComponent<LayoutProps<"/">>'.
+        Types of parameters '__0' and 'props' are incompatible.
+          Property 'searchParams' is missing in type 'LayoutProps<"/">' but required in type 'Readonly<{ children: ReactNode; searchParams: URLSearchParams | { [key: string]: string | string[] | undefined; }; params?: { [key: string]: string | string[]; } | undefined; }>'.
+app/actions/auth.ts(6,20): error TS7016: Could not find a declaration file for module 'bcrypt'. 'C:/Users/carlo/.gemini/antigravity/scratch/modmindcraftweb-master/node_modules/bcrypt/bcrypt.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/bcrypt` if it exists or add a new declaration (.d.ts) file containing `declare module 'bcrypt';`
+app/actions/auth.ts(68,9): error TS2353: Object literal may only specify known properties, and 'id' does not exist in type 'User'.
+app/actions/auth.ts(145,9): error TS2353: Object literal may only specify known properties, and 'id' does not exist in type 'User'.
+app/actions/auth.ts(156,9): error TS2353: Object literal may only specify known properties, and 'general' does not exist in type '{ server?: string[] | undefined; username?: string[] | undefined; email?: string[] | undefined; password?: string[] | undefined; role?: string[] | undefined; }'.
+app/actions/planes.action.ts(6,10): error TS2304: Cannot find name 'FormState'.
+app/actions/planes.action.ts(8,12): error TS2304: Cannot find name 'FormState'.
+app/actions/planes.action.ts(64,12): error TS2304: Cannot find name 'FormState'.
+app/actions/products.action.ts(6,10): error TS2304: Cannot find name 'FormState'.
+app/actions/products.action.ts(8,12): error TS2304: Cannot find name 'FormState'.
+app/actions/products.action.ts(53,12): error TS2304: Cannot find name 'FormState'.
+app/actions/users.ts(16,10): error TS2304: Cannot find name 'prisma'.
+app/actions/users.ts(50,24): error TS2304: Cannot find name 'prisma'.
+app/actions/users.ts(70,10): error TS2304: Cannot find name 'prisma'.
+app/actions/users.ts(82,10): error TS2304: Cannot find name 'prisma'.
+app/actions/users.ts(108,12): error TS2304: Cannot find name 'prisma'.
+app/auth/login/page.tsx(15,25): error TS7006: Parameter 'e' implicitly has an 'any' type.
+app/auth/register/page.tsx(13,25): error TS7006: Parameter 'e' implicitly has an 'any' type.
+app/components/AddPlanModal.tsx(6,40): error TS7031: Binding element 'editingPlan' implicitly has an 'any' type.
+app/components/AddPlanModal.tsx(6,53): error TS7031: Binding element 'onClose' implicitly has an 'any' type.
+app/components/AddPlanModal.tsx(148,28): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ name: any; description: any; price: any; currency: any; periodDays: any; isLifetime: any; isRecurring: any; trialDays: any; maxDevices: any; maxProjects: any; maxRequests: any; isActive: any; }'.
+  No index signature with a parameter of type 'string' was found on type '{ name: any; description: any; price: any; currency: any; periodDays: any; isLifetime: any; isRecurring: any; trialDays: any; maxDevices: any; maxProjects: any; maxRequests: any; isActive: any; }'.
+app/components/AddProductModal.tsx(5,42): error TS7031: Binding element 'editingProduct' implicitly has an 'any' type.
+app/components/AddProductModal.tsx(5,57): error TS7031: Binding element 'onClose' implicitly has an 'any' type.
+app/components/AddProductModal.tsx(31,27): error TS7006: Parameter 'e' implicitly has an 'any' type.
+app/components/AdminCard.tsx(2,37): error TS7031: Binding element 'title' implicitly has an 'any' type.
+app/components/AdminCard.tsx(2,44): error TS7031: Binding element 'href' implicitly has an 'any' type.
+app/components/Features.tsx(2,41): error TS7031: Binding element 'features' implicitly has an 'any' type.
+app/components/Features.tsx(14,26): error TS7006: Parameter 'feature' implicitly has an 'any' type.
+app/components/Pagination.tsx(3,37): error TS7031: Binding element 'currentPage' implicitly has an 'any' type.
+app/components/Pagination.tsx(3,49): error TS7031: Binding element 'totalPages' implicitly has an 'any' type.
+app/components/Pagination.tsx(3,60): error TS7031: Binding element 'onChangePage' implicitly has an 'any' type.
+app/components/PlanCard.tsx(6,36): error TS7031: Binding element 'plan' implicitly has an 'any' type.
+app/components/PlanCard.tsx(6,42): error TS7031: Binding element 'onView' implicitly has an 'any' type.
+app/components/PlanCard.tsx(6,50): error TS7031: Binding element 'onEdit' implicitly has an 'any' type.
+app/components/PlanCard.tsx(6,58): error TS7031: Binding element 'onDelete' implicitly has an 'any' type.
+app/components/Plans.tsx(8,39): error TS7031: Binding element 'planes' implicitly has an 'any' type.
+app/components/Plans.tsx(8,46): error TS7031: Binding element 'page' implicitly has an 'any' type.
+app/components/Plans.tsx(8,51): error TS7031: Binding element 'totalPages' implicitly has an 'any' type.
+app/components/Plans.tsx(11,23): error TS7006: Parameter 'plan' implicitly has an 'any' type.
+app/components/Plans.tsx(15,23): error TS7006: Parameter 'plan' implicitly has an 'any' type.
+app/components/Plans.tsx(19,25): error TS7006: Parameter 'plan' implicitly has an 'any' type.
+app/components/Plans.tsx(63,10): error TS7006: Parameter 'page' implicitly has an 'any' type.
+app/components/Plans.tsx(73,20): error TS7006: Parameter 'plan' implicitly has an 'any' type.
+app/components/Plans.tsx(85,10): error TS2741: Property 'editingPlan' is missing in type '{ onClose: () => void; }' but required in type '{ editingPlan: any; onClose: any; }'.
+app/components/Products.tsx(8,3): error TS7031: Binding element 'products' implicitly has an 'any' type.
+app/components/Products.tsx(9,3): error TS7031: Binding element 'totalPages' implicitly has an 'any' type.
+app/components/Products.tsx(10,3): error TS7031: Binding element 'currentPage' implicitly has an 'any' type.
+app/components/Products.tsx(11,3): error TS7031: Binding element 'itemsPerPage' implicitly has an 'any' type.
+app/components/Products.tsx(12,3): error TS7031: Binding element 'total' implicitly has an 'any' type.
+app/components/Products.tsx(24,29): error TS7006: Parameter 'page' implicitly has an 'any' type.
+app/components/Products.tsx(25,5): error TS2304: Cannot find name 'setCurrentPage'.
+app/components/Products.tsx(40,25): error TS7006: Parameter 'productId' implicitly has an 'any' type.
+app/components/Products.tsx(127,28): error TS7006: Parameter 'product' implicitly has an 'any' type.
+app/components/StatsCard.tsx(2,36): error TS7031: Binding element 'title' implicitly has an 'any' type.
+app/components/StatsCard.tsx(2,43): error TS7031: Binding element 'value' implicitly has an 'any' type.
+app/components/Users.tsx(2,38): error TS7031: Binding element 'users' implicitly has an 'any' type.
+app/components/Users.tsx(16,23): error TS7006: Parameter 'user' implicitly has an 'any' type.
+app/dashboard/page.tsx(78,21): error TS7031: Binding element 'title' implicitly has an 'any' type.
+app/dashboard/page.tsx(78,28): error TS7031: Binding element 'value' implicitly has an 'any' type.
+app/lib/prisma.ts(3,30): error TS2307: Cannot find module '@/app/generated/prisma/client' or its corresponding type declarations.
+app/products/page.tsx(13,31): error TS2339: Property 'page' does not exist on type 'URLSearchParams | { [key: string]: string | string[] | undefined; }'.
+  Property 'page' does not exist on type 'URLSearchParams'.
+app/products/page.tsx(14,32): error TS2339: Property 'limit' does not exist on type 'URLSearchParams | { [key: string]: string | string[] | undefined; }'.
+  Property 'limit' does not exist on type 'URLSearchParams'.
+app/products/page.tsx(15,24): error TS2339: Property 'name' does not exist on type 'URLSearchParams | { [key: string]: string | string[] | undefined; }'.
+  Property 'name' does not exist on type 'URLSearchParams'.
+app/service/Comment.ts(1,18): error TS2307: Cannot find module '../../lib/database/schemas/post' or its corresponding type declarations.
+app/service/Comment.ts(2,33): error TS2307: Cannot find module '../types/post' or its corresponding type declarations.
+app/service/Comment.ts(3,21): error TS2307: Cannot find module '@/lib/database/schemas/comment' or its corresponding type declarations.
+app/service/Device.ts(34,7): error TS7006: Parameter 'd' implicitly has an 'any' type.
+app/service/notifications.ts(3,33): error TS2307: Cannot find module '../types/users' or its corresponding type declarations.
+app/service/notifications.ts(4,20): error TS7016: Could not find a declaration file for module 'bcrypt'. 'C:/Users/carlo/.gemini/antigravity/scratch/modmindcraftweb-master/node_modules/bcrypt/bcrypt.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/bcrypt` if it exists or add a new declaration (.d.ts) file containing `declare module 'bcrypt';`
+app/service/notifications.ts(5,38): error TS2307: Cannot find module '../types/users' or its corresponding type declarations.
+app/service/notifications.ts(6,26): error TS2307: Cannot find module '@/lib/database/schemas/notification' or its corresponding type declarations.
+app/service/notifications.ts(7,27): error TS2307: Cannot find module '@/lib/database/schemas/friendRequest' or its corresponding type declarations.
+app/service/notifications.ts(9,18): error TS2307: Cannot find module '../../lib/database/schemas/user' or its corresponding type declarations.
+app/service/socket.ts(1,28): error TS2307: Cannot find module 'socket.io-client' or its corresponding type declarations.
+app/service/socket.ts(41,37): error TS7006: Parameter 'reason' implicitly has an 'any' type.
+app/service/socket.ts(48,40): error TS7006: Parameter 'error' implicitly has an 'any' type.
+app/service/User.ts(1,20): error TS7016: Could not find a declaration file for module 'bcrypt'. 'C:/Users/carlo/.gemini/antigravity/scratch/modmindcraftweb-master/node_modules/bcrypt/bcrypt.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/bcrypt` if it exists or add a new declaration (.d.ts) file containing `declare module 'bcrypt';`
+app/service/User.ts(2,24): error TS2307: Cannot find module '@/prisma/client' or its corresponding type declarations.
+app/service/User.ts(12,17): error TS2339: Property 'id' does not exist on type 'User'.
+app/service/User.ts(117,7): error TS2353: Object literal may only specify known properties, and 'id' does not exist in type 'User'.
+app/stats/page.tsx(28,9): error TS2739: Type '{ products: never[]; }' is missing the following properties from type '{ products: any; totalPages: any; currentPage: any; itemsPerPage: any; total: any; }': totalPages, currentPage, itemsPerPage, total
